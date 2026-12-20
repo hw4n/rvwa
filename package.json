@@ -13,7 +13,7 @@
     "@auth/core": "0.41.3",
     "@aws-sdk/client-s3": "^3.1054.0",
     "@aws-sdk/s3-request-presigner": "^3.1054.0",
-    "@convex-dev/auth": "^0.0.99",
+    "@convex-dev/auth": "^0.0.100",
     "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "convex": "^1.48.0",
